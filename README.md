@@ -92,7 +92,7 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## OUTPUT
 
-![alt text](<Screenshot (37).png>)
 
+![alt text](<surya/mysmiley/static/Screenshot (37).png>)
 ## RESULT
 Thus the program for creating Smiley using HTML5 Canvas graphics is successfully executed.
